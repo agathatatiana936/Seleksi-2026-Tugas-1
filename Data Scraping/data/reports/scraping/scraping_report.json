@@ -1,0 +1,25 @@
+{
+  "status": "completed",
+  "started_at": "2026-07-22T03:50:32+00:00",
+  "finished_at": "2026-07-22T03:51:06+00:00",
+  "source_url": "https://archive.org/details/DeadAndCompany",
+  "direct_navigation_url_count": 1,
+  "method": "Rendered collection-page scraping with Playwright; no direct navigation to individual item detail pages.",
+  "max_items": 200,
+  "max_scrolls": 80,
+  "scroll_statistics": {
+    "scrolls_performed": 16,
+    "unique_item_links_visible": 76
+  },
+  "record_counts": {
+    "collections": 1,
+    "artists": 1,
+    "locations": 4,
+    "venues": 47,
+    "concerts": 67,
+    "recordings": 76,
+    "raw_collection_items": 76
+  },
+  "validation_error_count": 0,
+  "validation_warning_count": 0
+}

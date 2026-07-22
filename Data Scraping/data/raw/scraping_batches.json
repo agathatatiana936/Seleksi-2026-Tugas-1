@@ -1,0 +1,14 @@
+[
+  {
+    "scraping_batch_id": "batch_6e6009a8f0f08e9f7e78",
+    "collection_id": "collection_50e65e0567fa69f2d209",
+    "source_url": "https://archive.org/details/DeadAndCompany",
+    "started_at": "2026-07-22T01:32:13+00:00",
+    "observed_at": "2026-07-22T01:32:52+00:00",
+    "max_items": 200,
+    "max_scrolls": 80,
+    "scrolls_performed": 17,
+    "visible_item_link_count": 76,
+    "extracted_item_count": 76
+  }
+]
