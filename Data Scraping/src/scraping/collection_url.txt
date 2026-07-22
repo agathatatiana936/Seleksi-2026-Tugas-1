@@ -1,0 +1,4 @@
+# Tepat satu URL collection Internet Archive.
+# Baris kosong dan baris yang diawali tanda # akan diabaikan.
+
+https://archive.org/details/DeadAndCompany
