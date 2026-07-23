@@ -1,0 +1,81 @@
+{
+  "status": "completed",
+  "source_url": "https://archive.org/details/DeadAndCompany",
+  "input_counts": {
+    "raw_collection_items": 76,
+    "collections": 1,
+    "artists": 1,
+    "locations": 4,
+    "venues": 47,
+    "concerts": 67,
+    "recordings": 76
+  },
+  "output_counts": {
+    "collections": 1,
+    "artists": 1,
+    "locations": 5,
+    "venues": 38,
+    "concerts": 63,
+    "recordings": 76
+  },
+  "rejected_record_count": 0,
+  "transformations": {
+    "artist_rows_collapsed": 0,
+    "venue_rows_collapsed": 9,
+    "concert_rows_collapsed": 4,
+    "recording_rows_removed": 0,
+    "venue_alias_rule_count": 14,
+    "artist_alias_rule_count": 0,
+    "venue_location_propagation_count": 2
+  },
+  "data_quality": {
+    "venues_without_location": 33,
+    "venues_with_location": 5,
+    "merged_concert_group_count": 8,
+    "conflicting_venue_location_count": 0
+  },
+  "preprocessing_steps": [
+    "unicode_nfkc_normalization",
+    "whitespace_normalization",
+    "missing_value_to_null",
+    "artist_alias_normalization",
+    "venue_alias_normalization",
+    "venue_location_parsing",
+    "known_location_propagation_within_same_canonical_venue",
+    "iso_date_validation",
+    "deterministic_id_regeneration",
+    "artist_venue_concert_deduplication",
+    "foreign_key_remapping",
+    "redundant_field_removal",
+    "referential_integrity_validation"
+  ],
+  "removed_redundant_or_empty_fields": {
+    "collections": [
+      "page_title",
+      "description",
+      "reported_item_count",
+      "extracted_recording_count"
+    ],
+    "concerts": [
+      "event_year",
+      "event_month",
+      "event_day",
+      "recording_count"
+    ],
+    "recordings": [
+      "artist_id",
+      "media_type_id",
+      "thumbnail_url",
+      "upload_date_text",
+      "page_position",
+      "parse_status",
+      "parse_note",
+      "raw_card_text"
+    ],
+    "venues": [
+      "venue_full_text"
+    ]
+  },
+  "validation_error_count": 0,
+  "validation_warning_count": 1
+}

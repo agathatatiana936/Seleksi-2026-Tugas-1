@@ -1,0 +1,164 @@
+{
+  "collection_correction": {
+    "before": "Internet Archive",
+    "after": "Dead & Company"
+  },
+  "artist_aliases_applied": [],
+  "venue_aliases_applied": [
+    {
+      "raw_value": "Alpine Valley Music Theater, East Troy, WI",
+      "canonical_value": "Alpine Valley Music Theater",
+      "record_count": 1
+    },
+    {
+      "raw_value": "Bethel Woods Center for the Arts, Bethel, NY",
+      "canonical_value": "Bethel Woods Center for the Arts",
+      "record_count": 2
+    },
+    {
+      "raw_value": "Citi-Field",
+      "canonical_value": "Citi Field",
+      "record_count": 1
+    },
+    {
+      "raw_value": "Citifield",
+      "canonical_value": "Citi Field",
+      "record_count": 1
+    },
+    {
+      "raw_value": "Folsam Field",
+      "canonical_value": "Folsom Field",
+      "record_count": 1
+    },
+    {
+      "raw_value": "Moon palace, Cancun Mexico",
+      "canonical_value": "Moon Palace",
+      "record_count": 1
+    },
+    {
+      "raw_value": "PNC Pavillion",
+      "canonical_value": "PNC Pavilion",
+      "record_count": 1
+    },
+    {
+      "raw_value": "Playing In The Sand",
+      "canonical_value": "Barceló Maya",
+      "record_count": 1
+    },
+    {
+      "raw_value": "Playing In The Sand ~ Barcelo Maya Beach Resort",
+      "canonical_value": "Barceló Maya",
+      "record_count": 1
+    },
+    {
+      "raw_value": "SPAC",
+      "canonical_value": "Saratoga Performing Arts Center",
+      "record_count": 1
+    },
+    {
+      "raw_value": "Saratoga Preforming Arts Center",
+      "canonical_value": "Saratoga Performing Arts Center",
+      "record_count": 1
+    },
+    {
+      "raw_value": "The Sphere",
+      "canonical_value": "Sphere",
+      "record_count": 3
+    },
+    {
+      "raw_value": "The Sphere, Las Vegas, NV",
+      "canonical_value": "Sphere",
+      "record_count": 1
+    },
+    {
+      "raw_value": "Xfinity Center, Mansfield, MA",
+      "canonical_value": "Xfinity Center",
+      "record_count": 1
+    }
+  ],
+  "location_propagations": [
+    {
+      "venue_name": "Sphere",
+      "location_id": "location_f7b642e3735fd601c913",
+      "records_with_explicit_location": 1,
+      "records_receiving_propagated_location": 5
+    },
+    {
+      "venue_name": "Xfinity Center",
+      "location_id": "location_ddbfda3d773a0ab5afa9",
+      "records_with_explicit_location": 1,
+      "records_receiving_propagated_location": 1
+    }
+  ],
+  "conflicting_venue_locations": [],
+  "merged_concert_groups": [
+    {
+      "concert_id": "concert_d8616417bf3c6c8d21fa",
+      "event_date": "2016-06-20",
+      "recording_count": 3,
+      "source_title_variants": [
+        "Dead & Company Live at BB&T Pavilion on 2016-06-20"
+      ]
+    },
+    {
+      "concert_id": "concert_0cf8a4fbd76a8822f89a",
+      "event_date": "2018-06-11",
+      "recording_count": 2,
+      "source_title_variants": [
+        "Dead & Company Live at SPAC on 2018-06-11",
+        "Dead & Company Live at Saratoga Performing Arts Center on 2018-06-11"
+      ]
+    },
+    {
+      "concert_id": "concert_8fd9fce69b2574024aba",
+      "event_date": "2018-06-16",
+      "recording_count": 2,
+      "source_title_variants": [
+        "Dead & Company Live at Citi Field on 2018-06-16"
+      ]
+    },
+    {
+      "concert_id": "concert_c3988c357bc191e80738",
+      "event_date": "2018-07-13",
+      "recording_count": 2,
+      "source_title_variants": [
+        "Dead & Company Live at Folsam Field on 2018-07-13",
+        "Dead & Company Live at Folsom Field on 2018-07-13"
+      ]
+    },
+    {
+      "concert_id": "concert_48fd4aa2a1294d936d33",
+      "event_date": "2018-07-14",
+      "recording_count": 4,
+      "source_title_variants": [
+        "Dead & Company Live at Folsom Field on 2018-07-14"
+      ]
+    },
+    {
+      "concert_id": "concert_64612a20df0dad13e241",
+      "event_date": "2019-01-19",
+      "recording_count": 2,
+      "source_title_variants": [
+        "Dead & Company Live at Playing In The Sand on 2019-01-19",
+        "Dead & Company Live at Playing In The Sand ~ Barcelo Maya Beach Resort on 2019-01-19"
+      ]
+    },
+    {
+      "concert_id": "concert_2e8f7ffa5771767701b4",
+      "event_date": "2021-08-23",
+      "recording_count": 2,
+      "source_title_variants": [
+        "Dead & Company Live at Bethel Woods Center for the Arts, Bethel, NY on 2021-08-23"
+      ]
+    },
+    {
+      "concert_id": "concert_858082576a65c87dd40e",
+      "event_date": "2023-06-17",
+      "recording_count": 4,
+      "source_title_variants": [
+        "Dead & Company Live at Saratoga Performing Arts Center on 2023-06-17",
+        "Dead & Company Live at Saratoga Preforming Arts Center on 2023-06-17"
+      ]
+    }
+  ]
+}

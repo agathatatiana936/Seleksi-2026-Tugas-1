@@ -1,0 +1,37 @@
+[
+  {
+    "location_id": "location_8a17a225660a575274df",
+    "city": "Bethel",
+    "state_or_region": "NY",
+    "country": null,
+    "source_collection_url": "https://archive.org/details/DeadAndCompany"
+  },
+  {
+    "location_id": "location_6be3527adf42abfe2ef1",
+    "city": "Cancun",
+    "state_or_region": null,
+    "country": "Mexico",
+    "source_collection_url": "https://archive.org/details/DeadAndCompany"
+  },
+  {
+    "location_id": "location_1d91a4aa4a1a498e170f",
+    "city": "East Troy",
+    "state_or_region": "WI",
+    "country": null,
+    "source_collection_url": "https://archive.org/details/DeadAndCompany"
+  },
+  {
+    "location_id": "location_f7b642e3735fd601c913",
+    "city": "Las Vegas",
+    "state_or_region": "NV",
+    "country": null,
+    "source_collection_url": "https://archive.org/details/DeadAndCompany"
+  },
+  {
+    "location_id": "location_ddbfda3d773a0ab5afa9",
+    "city": "Mansfield",
+    "state_or_region": "MA",
+    "country": null,
+    "source_collection_url": "https://archive.org/details/DeadAndCompany"
+  }
+]
