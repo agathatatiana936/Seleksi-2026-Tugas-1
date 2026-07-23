@@ -1,0 +1,8 @@
+[
+  {
+    "severity": "warning",
+    "entity": "venues",
+    "record_key": null,
+    "message": "33 venue tidak memiliki lokasi eksplisit pada source title. Nilai dibiarkan NULL."
+  }
+]

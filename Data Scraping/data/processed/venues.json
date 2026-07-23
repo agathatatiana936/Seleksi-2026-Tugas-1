@@ -1,0 +1,230 @@
+[
+  {
+    "venue_id": "venue_cf73b87eb4cf488de24d",
+    "venue_name": "Alpine Valley Music Theater",
+    "location_id": "location_1d91a4aa4a1a498e170f",
+    "source_collection_url": "https://archive.org/details/DeadAndCompany"
+  },
+  {
+    "venue_id": "venue_69f7ec3ecb4c5c892e21",
+    "venue_name": "Amway Center",
+    "location_id": null,
+    "source_collection_url": "https://archive.org/details/DeadAndCompany"
+  },
+  {
+    "venue_id": "venue_c36ac8b38cf1a116d20d",
+    "venue_name": "Barceló Maya",
+    "location_id": null,
+    "source_collection_url": "https://archive.org/details/DeadAndCompany"
+  },
+  {
+    "venue_id": "venue_27cbbf938c146df618b2",
+    "venue_name": "BB&T Pavilion",
+    "location_id": null,
+    "source_collection_url": "https://archive.org/details/DeadAndCompany"
+  },
+  {
+    "venue_id": "venue_2be6fe4a6adc24a7ea7c",
+    "venue_name": "Bethel Woods Center for the Arts",
+    "location_id": "location_8a17a225660a575274df",
+    "source_collection_url": "https://archive.org/details/DeadAndCompany"
+  },
+  {
+    "venue_id": "venue_3549bb2c0108759e1e85",
+    "venue_name": "Bridgestone Arena",
+    "location_id": null,
+    "source_collection_url": "https://archive.org/details/DeadAndCompany"
+  },
+  {
+    "venue_id": "venue_bd0fb9c6837e6b9e26b8",
+    "venue_name": "Citi Field",
+    "location_id": null,
+    "source_collection_url": "https://archive.org/details/DeadAndCompany"
+  },
+  {
+    "venue_id": "venue_b6d2e0cf71a5d23c30c4",
+    "venue_name": "Darien Lake Amphitheater",
+    "location_id": null,
+    "source_collection_url": "https://archive.org/details/DeadAndCompany"
+  },
+  {
+    "venue_id": "venue_65f313fd9d033e150c9c",
+    "venue_name": "DCU Center",
+    "location_id": null,
+    "source_collection_url": "https://archive.org/details/DeadAndCompany"
+  },
+  {
+    "venue_id": "venue_20a22981f336d2590f08",
+    "venue_name": "DIY unmixed tracks - Blossom",
+    "location_id": null,
+    "source_collection_url": "https://archive.org/details/DeadAndCompany"
+  },
+  {
+    "venue_id": "venue_2b5194adc91fc15b29e9",
+    "venue_name": "DIY unmixed tracks - Darien Lake",
+    "location_id": null,
+    "source_collection_url": "https://archive.org/details/DeadAndCompany"
+  },
+  {
+    "venue_id": "venue_b75a78cfa2f63dc8684f",
+    "venue_name": "DIY unmixed tracks - Riverbend",
+    "location_id": null,
+    "source_collection_url": "https://archive.org/details/DeadAndCompany"
+  },
+  {
+    "venue_id": "venue_d1ad2016fca9c15a277c",
+    "venue_name": "DIY unmixed tracks - SPAC",
+    "location_id": null,
+    "source_collection_url": "https://archive.org/details/DeadAndCompany"
+  },
+  {
+    "venue_id": "venue_f5296cfcffee7e957551",
+    "venue_name": "Fenway Park",
+    "location_id": null,
+    "source_collection_url": "https://archive.org/details/DeadAndCompany"
+  },
+  {
+    "venue_id": "venue_3ab681e100ff6a024676",
+    "venue_name": "Folsom Field",
+    "location_id": null,
+    "source_collection_url": "https://archive.org/details/DeadAndCompany"
+  },
+  {
+    "venue_id": "venue_0834e967c516530875c2",
+    "venue_name": "Great Woods a/k/a Xfinity Center",
+    "location_id": null,
+    "source_collection_url": "https://archive.org/details/DeadAndCompany"
+  },
+  {
+    "venue_id": "venue_7b3e943a799f14dbb094",
+    "venue_name": "Greensboro Coliseum",
+    "location_id": null,
+    "source_collection_url": "https://archive.org/details/DeadAndCompany"
+  },
+  {
+    "venue_id": "venue_d4e8e44894fee4cdb26d",
+    "venue_name": "Hollywood Casino Amphitheater",
+    "location_id": null,
+    "source_collection_url": "https://archive.org/details/DeadAndCompany"
+  },
+  {
+    "venue_id": "venue_a34382a478a45af8f319",
+    "venue_name": "Hollywood Casino Amphitheatre",
+    "location_id": null,
+    "source_collection_url": "https://archive.org/details/DeadAndCompany"
+  },
+  {
+    "venue_id": "venue_4b81483ea18ee7bf0a40",
+    "venue_name": "Lockn'",
+    "location_id": null,
+    "source_collection_url": "https://archive.org/details/DeadAndCompany"
+  },
+  {
+    "venue_id": "venue_6e2292c48315a694b95e",
+    "venue_name": "Madison Square Garden",
+    "location_id": null,
+    "source_collection_url": "https://archive.org/details/DeadAndCompany"
+  },
+  {
+    "venue_id": "venue_eb1b028d79c4cb34e71e",
+    "venue_name": "Moon Palace",
+    "location_id": "location_6be3527adf42abfe2ef1",
+    "source_collection_url": "https://archive.org/details/DeadAndCompany"
+  },
+  {
+    "venue_id": "venue_69ddfbff1d17daa0d646",
+    "venue_name": "Oracle Park",
+    "location_id": null,
+    "source_collection_url": "https://archive.org/details/DeadAndCompany"
+  },
+  {
+    "venue_id": "venue_a1beff1859898bff9303",
+    "venue_name": "PNC Pavilion",
+    "location_id": null,
+    "source_collection_url": "https://archive.org/details/DeadAndCompany"
+  },
+  {
+    "venue_id": "venue_99fe6044f612e182a974",
+    "venue_name": "Polo Field - Golden Gate Park",
+    "location_id": null,
+    "source_collection_url": "https://archive.org/details/DeadAndCompany"
+  },
+  {
+    "venue_id": "venue_3ab50c62c14237009eca",
+    "venue_name": "Riverbend Music Center",
+    "location_id": null,
+    "source_collection_url": "https://archive.org/details/DeadAndCompany"
+  },
+  {
+    "venue_id": "venue_89138bde7b6ba2c59edb",
+    "venue_name": "Ruoff Home Mortgage Music Center",
+    "location_id": null,
+    "source_collection_url": "https://archive.org/details/DeadAndCompany"
+  },
+  {
+    "venue_id": "venue_1e1d3b9a474f83d8593e",
+    "venue_name": "Saratoga Performing Arts Center",
+    "location_id": null,
+    "source_collection_url": "https://archive.org/details/DeadAndCompany"
+  },
+  {
+    "venue_id": "venue_80facf5dcf19b911a43b",
+    "venue_name": "Sphere",
+    "location_id": "location_f7b642e3735fd601c913",
+    "source_collection_url": "https://archive.org/details/DeadAndCompany"
+  },
+  {
+    "venue_id": "venue_ad9d12daacdf4f6dabbf",
+    "venue_name": "TD Garden",
+    "location_id": null,
+    "source_collection_url": "https://archive.org/details/DeadAndCompany"
+  },
+  {
+    "venue_id": "venue_e9a05097a188523b6468",
+    "venue_name": "The Forum",
+    "location_id": null,
+    "source_collection_url": "https://archive.org/details/DeadAndCompany"
+  },
+  {
+    "venue_id": "venue_1f88dd462c6fe24305d8",
+    "venue_name": "Times Union Center",
+    "location_id": null,
+    "source_collection_url": "https://archive.org/details/DeadAndCompany"
+  },
+  {
+    "venue_id": "venue_6a3b61ddbab8b2ebe086",
+    "venue_name": "Tonight Show with Jimmy Fallon",
+    "location_id": null,
+    "source_collection_url": "https://archive.org/details/DeadAndCompany"
+  },
+  {
+    "venue_id": "venue_a322dd406e11ba516ece",
+    "venue_name": "Toyota Amphitheatre",
+    "location_id": null,
+    "source_collection_url": "https://archive.org/details/DeadAndCompany"
+  },
+  {
+    "venue_id": "venue_69489425bfdbbbfc1d2b",
+    "venue_name": "Well's Fargo Center",
+    "location_id": null,
+    "source_collection_url": "https://archive.org/details/DeadAndCompany"
+  },
+  {
+    "venue_id": "venue_822108555c61c8861f59",
+    "venue_name": "Wells Fargo Center",
+    "location_id": null,
+    "source_collection_url": "https://archive.org/details/DeadAndCompany"
+  },
+  {
+    "venue_id": "venue_fd4d9ece6c13b6e56877",
+    "venue_name": "Wrigley Field",
+    "location_id": null,
+    "source_collection_url": "https://archive.org/details/DeadAndCompany"
+  },
+  {
+    "venue_id": "venue_48bf7b28646ceb615b39",
+    "venue_name": "Xfinity Center",
+    "location_id": "location_ddbfda3d773a0ab5afa9",
+    "source_collection_url": "https://archive.org/details/DeadAndCompany"
+  }
+]
